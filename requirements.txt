@@ -1,0 +1,24 @@
+# Swayo Analytics Pipeline — Dependencies
+# Install: pip install -r requirements.txt
+
+# Core HTTP + scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.1.0                  # faster HTML parser for bs4
+
+# Database
+pymongo>=4.6.0
+
+# NLP (for the analysis phase — not needed for collection)
+transformers>=4.38.0         # for XLM-RoBERTa multilingual sentiment
+torch>=2.2.0                 # backend for transformers
+langdetect>=1.0.9            # detect Hindi/Hinglish reviews
+emoji>=2.10.0                # convert emoji to text labels
+
+# Data wrangling
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Utilities
+python-dotenv>=1.0.0         # load .env for API keys
+tqdm>=4.66.0                 # progress bars
